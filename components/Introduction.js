@@ -38,18 +38,6 @@ import Image from "next/image";
         >
           <Image src={"/logo-linkedin.svg"} width={33} height={33} alt="icon" />{" "}
         </Link>{" "}
-        <Link
-          href="https://www.instagram.com/jefferyagyepong_/"
-          target="_blank"
-          className="footer-link-item"
-        >
-          <Image
-            src={"/logo-instagram.svg"}
-            width={33}
-            height={33}
-            alt="icon"
-          />{" "}
-        </Link>
 
       </div>
               <p>Are you new to the world of building websites? Let me guide 
