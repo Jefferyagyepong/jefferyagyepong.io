@@ -4,16 +4,16 @@ import Image from "next/image";
   return (
     <div className="fluid-container-row">
   
-Academic & Technical Projects
+<b>Academic and Technical Projects</b>
 
 
-Coast Collective — Scalable E-Commerce & Logistics Platform
+<span>Coast Collective — Scalable E-Commerce & Logistics Platform</span>
 
-Role: Lead Developer & Systems Architect
+<p>Role: Lead Developer & Systems Architect
 Designed and deployed a full-stack e-commerce platform serving customers across all 16 regions of Ghana.
 • Technical Highlights: Engineered responsive frontend interfaces, integrated regional delivery logic, and optimized media delivery pipelines for varying bandwidth environments.
 • Impact: Streamlined retail operations and nationwide order fulfillment.
-• [View Live Deployment] | [View Source Code / Architecture Docs]
+• [View Live Deployment] | [View Source Code / Architecture Docs]</p>
     </div>
   );
 }
