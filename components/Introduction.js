@@ -40,8 +40,10 @@ import Image from "next/image";
         </Link>{" "}
 
       </div>
-              <p>Are you new to the world of building websites? Let me guide 
-    you on your journey to becoming a skilled professional</p>
+              <p>
+About & Research Interests
+
+I am a Full-Stack Software Engineer based in Kumasi, Ghana, with a strong background in designing scalable web architectures and building practical digital solutions. I am currently applying to the Graduate Program at Memorial University of Newfoundland (MUN) to deepen my expertise in software engineering, distributed systems, and human-computer interaction./p>
 </div>
   );
 }
