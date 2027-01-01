@@ -9,8 +9,13 @@ import Image from "next/image";
   <Image  className="profile-picture" src ={"/IMG_3237.jpeg"} width={80} height={70}/>
   
   </div>
+  
+Jeffery Agyepong
+
+
+  
 <h2>Jeffery Agyepong</h2>
-<h5>Fullstack Developer </h5>
+<h5>Prospective Graduate Student (M.Sc. in Computer Science / Software Engineering) | Full-Stack Software Engineer </h5>
 <address>PLT 20 ASOKWA, Ksi</address>
 <span>Follow my socials</span>
 
