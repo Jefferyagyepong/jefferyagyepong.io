@@ -12,7 +12,7 @@ import Image from "next/image";
   
   
 <h2>Jeffery Agyepong</h2>
-<h5>Prospective Graduate Student (M.Sc. in Computer Science / Software Engineering) | Full-Stack Software Engineer </h5>
+<h5>Prospective Graduate Student (M.Sc. in Computer Science / Software Engineering) | Full-Stack Web applications Dev</h5>
 <address>PLT 20 ASOKWA, Ksi</address>
 <span>Follow my socials</span>
 
