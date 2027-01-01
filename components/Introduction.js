@@ -12,9 +12,9 @@ import Image from "next/image";
   
   
 <h2>Jeffery Agyepong</h2>
-<h5>Prospective Graduate Student (M.Sc. in Computer Science / Software Engineering) | Full-Stack Web applications Dev</h5>
+<h5>Prospective Graduate Student (M.Sc. in Computer Science / Software Engineering) | Full-Stack Web Applications Dev</h5>
 
-<span>Follow</span>
+<span>Connect</span>
 
     <div className="bg-white">
         <Link
